@@ -1,0 +1,10 @@
+{
+    "model_name": "mlp_baseline",
+    "checkpoint_path": "c:\\Users\\Msi\\Desktop\\sessione invernale\\machine-learing\\progetto_cifar10-new\\models\\mlp_baseline_best.keras",
+    "number_of_parameters": 1707274,
+    "validation_accuracy": 0.444,
+    "validation_macro_f1": 0.4376355565329691,
+    "architecture_frozen": true,
+    "hyperparameters_frozen": true,
+    "test_set_used": false
+}
