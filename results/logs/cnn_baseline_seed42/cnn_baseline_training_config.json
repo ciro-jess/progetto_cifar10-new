@@ -1,0 +1,59 @@
+{
+    "experiment_name": "cnn_baseline_seed42",
+    "model_name": "cnn_baseline",
+    "framework": "TensorFlow",
+    "api": "tf.keras",
+    "seed": 42,
+    "number_of_parameters": 591274,
+    "optimizer": {
+        "name": "Adam",
+        "initial_learning_rate": 0.001
+    },
+    "loss": "SparseCategoricalCrossentropy",
+    "metric": "SparseCategoricalAccuracy",
+    "batch_size": 64,
+    "maximum_epochs": 50,
+    "monitor": "val_loss",
+    "early_stopping": {
+        "enabled": true,
+        "patience": 8,
+        "mode": "min",
+        "restore_best_weights": true
+    },
+    "reduce_lr_on_plateau": {
+        "enabled": true,
+        "patience": 3,
+        "factor": 0.5,
+        "minimum_learning_rate": 1e-06,
+        "mode": "min"
+    },
+    "model_checkpoint": {
+        "enabled": true,
+        "save_best_only": true,
+        "save_weights_only": false,
+        "filepath": "c:\\Users\\Msi\\Desktop\\sessione invernale\\machine-learing\\progetto_cifar10-new\\models\\cnn_baseline_best.keras"
+    },
+    "csv_logger": {
+        "enabled": true,
+        "filepath": "c:\\Users\\Msi\\Desktop\\sessione invernale\\machine-learing\\progetto_cifar10-new\\results\\logs\\cnn_baseline_seed42\\cnn_baseline_training_log.csv"
+    },
+    "epoch_time_logger": {
+        "enabled": true
+    },
+    "training_examples": 45000,
+    "validation_examples": 5000,
+    "training_batches_per_epoch": 704,
+    "validation_batches": 79,
+    "data_augmentation": false,
+    "batch_normalization": false,
+    "l2_regularization": false,
+    "xla": false,
+    "test_set_used": false,
+    "compiled": true,
+    "training_started": true,
+    "training_completed": true,
+    "epochs_completed": 34,
+    "best_epoch": 26,
+    "best_validation_loss": 0.6012578010559082,
+    "validation_accuracy_at_best_epoch": 0.8029999732971191
+}

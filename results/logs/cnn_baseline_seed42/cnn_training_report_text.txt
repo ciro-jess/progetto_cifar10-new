@@ -1,0 +1,36 @@
+
+## Addestramento della CNN baseline
+
+La CNN baseline è stata addestrata utilizzando 45.000 immagini di
+training e monitorata mediante 5.000 immagini di validation.
+
+L'esperimento prevedeva un massimo di 50 epoche,
+mini-batch da 64 immagini e l'ottimizzatore Adam con
+learning rate iniziale pari a 0.001.
+
+Il training è terminato dopo 34 epoche. La
+migliore validation loss è stata osservata all'epoca
+26.
+
+Alla migliore epoca, la training accuracy è risultata pari al
+83.42%, mentre la validation accuracy è
+risultata pari al 80.30%.
+
+La training loss è risultata pari a
+0.459566, mentre la validation loss è risultata
+pari a 0.601258.
+
+Il generalization gap dell'accuracy è risultato pari al
+3.12%. La valutazione descrittiva è:
+gap moderato.
+
+La durata complessiva del training è stata pari a
+11.05 minuti, con un tempo medio di
+19.51 secondi per epoca.
+
+La CNN contiene 591,274 parametri addestrabili.
+
+La CNN baseline non utilizza data augmentation, Batch Normalization,
+regolarizzazione L2 o XLA.
+
+Il test set non è stato utilizzato.
