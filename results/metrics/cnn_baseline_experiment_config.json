@@ -1,0 +1,67 @@
+{
+    "experiment_name": "cnn_baseline",
+    "experiment_phase": "Fase 4 - Blocco A",
+    "framework": "TensorFlow",
+    "api": "tf.keras",
+    "seed": 42,
+    "input_shape": [
+        32,
+        32,
+        3
+    ],
+    "number_of_classes": 10,
+    "convolutional_blocks": [
+        {
+            "filters": 32,
+            "convolutions": 2,
+            "kernel_size": [
+                3,
+                3
+            ],
+            "padding": "same",
+            "activation": "relu",
+            "pool_size": [
+                2,
+                2
+            ],
+            "dropout": 0.25
+        },
+        {
+            "filters": 64,
+            "convolutions": 2,
+            "kernel_size": [
+                3,
+                3
+            ],
+            "padding": "same",
+            "activation": "relu",
+            "pool_size": [
+                2,
+                2
+            ],
+            "dropout": 0.25
+        }
+    ],
+    "classifier": {
+        "flattened_features": 4096,
+        "dense_units": 128,
+        "activation": "relu",
+        "dropout": 0.5,
+        "output_units": 10,
+        "output_activation": "softmax"
+    },
+    "kernel_initializer": "he_normal",
+    "total_parameters": 591274,
+    "trainable_parameters": 591274,
+    "non_trainable_parameters": 0,
+    "mlp_parameters": 1707274,
+    "parameter_reduction_percentage": 65.3673634109112,
+    "batch_size": 64,
+    "data_augmentation": false,
+    "batch_normalization": false,
+    "l2_regularization": false,
+    "xla": false,
+    "compiled": false,
+    "trained": false,
+    "test_set_used": false
+}
