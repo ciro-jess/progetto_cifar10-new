@@ -1,0 +1,12 @@
+metric,value
+Epoche completate,38.0
+Migliore epoca,30.0
+Training loss alla migliore epoca,0.6779139041900635
+Validation loss minima,0.5627626180648804
+Training accuracy alla migliore epoca,0.7671555280685425
+Validation accuracy alla migliore epoca,0.8008000254631042
+Validation accuracy massima,0.801800012588501
+Generalization gap accuracy,-0.03364449739456177
+"Tempo totale, secondi",1405.6084784999985
+"Tempo medio per epoca, secondi",36.9874321973681
+Numero parametri,592234.0

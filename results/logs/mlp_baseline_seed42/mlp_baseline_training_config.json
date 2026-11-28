@@ -48,8 +48,5 @@
     "data_augmentation": false,
     "test_set_used": false,
     "compiled": true,
-    "training_started": true,
-    "training_completed": true,
-    "epochs_completed": 50,
-    "best_epoch": 42
+    "training_started": false
 }

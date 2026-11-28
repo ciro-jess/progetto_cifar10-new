@@ -1,0 +1,35 @@
+
+## Addestramento della CNN migliorata
+
+La CNN migliorata è stata addestrata utilizzando 45.000 immagini di
+training e monitorata mediante 5.000 immagini di validation.
+
+La rete utilizza data augmentation e Batch Normalization. Il training
+prevedeva un massimo di 50 epoche, mini-batch da
+64 immagini e Adam con learning rate iniziale pari a
+0.001.
+
+Il training è terminato dopo 38 epoche. La
+migliore validation loss è stata osservata all'epoca
+30.
+
+Alla migliore epoca, la training accuracy è risultata pari al
+76.72%, mentre la validation
+accuracy è risultata pari al
+80.08%.
+
+La training loss è risultata pari a
+0.677914, mentre la validation loss è
+risultata pari a 0.562763.
+
+Il generalization gap dell'accuracy è risultato pari al
+-3.36%. La valutazione descrittiva
+è: gap moderato.
+
+La durata complessiva è stata pari a
+23.43 minuti, con un tempo medio
+di 36.99 secondi per epoca.
+
+Il modello contiene 592,234 parametri.
+
+Il test set non è stato utilizzato.

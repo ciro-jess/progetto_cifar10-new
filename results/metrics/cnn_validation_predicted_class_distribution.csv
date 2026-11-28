@@ -1,0 +1,11 @@
+class_id,class_name,class_name_it,actual_count,predicted_count,difference
+0,airplane,aeroplano,500,462,-38
+1,automobile,automobile,500,478,-22
+2,bird,uccello,500,452,-48
+3,cat,gatto,500,542,42
+4,deer,cervo,500,544,44
+5,dog,cane,500,461,-39
+6,frog,rana,500,536,36
+7,horse,cavallo,500,493,-7
+8,ship,nave,500,544,44
+9,truck,camion,500,488,-12
