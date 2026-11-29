@@ -5,31 +5,31 @@ Il miglior checkpoint della CNN baseline è stato valutato sul
 validation set composto da 5.000 immagini, con 500 esempi per classe.
 
 Il modello ha ottenuto un'accuracy pari al
-79.54%, una macro precision pari a
-0.7969, una macro recall pari a
-0.7954 e un macro F1-score pari a
-0.7952.
+80.08%, una macro precision pari a
+0.8015, una macro recall pari a
+0.8008 e un macro F1-score pari a
+0.8008.
 
 Il weighted F1-score è risultato pari a
-0.7952.
+0.8008.
 
 La classe con il migliore F1-score è risultata
-automobile (automobile), con un valore pari a
-0.8998.
+ship (nave), con un valore pari a
+0.9061.
 
 La classe più difficile è risultata
 cat (gatto), con un F1-score
-pari a 0.6180.
+pari a 0.6350.
 
 La confusione direzionale più frequente riguarda immagini reali della
 classe dog classificate come
 cat, per un totale di
-104 esempi.
+83 esempi.
 
 La confidenza media delle predizioni corrette è risultata pari al
-88.61%, mentre quella delle predizioni
+89.53%, mentre quella delle predizioni
 errate è risultata pari al
-61.21%.
+62.78%.
 
 La CNN baseline è stata congelata dopo questa valutazione. Il test set
 non è stato utilizzato.

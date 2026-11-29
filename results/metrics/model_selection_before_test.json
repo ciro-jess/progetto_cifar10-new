@@ -1,0 +1,27 @@
+{
+    "selection_timestamp": "2026-11-29T12:27:16.737358",
+    "selection_split": "validation",
+    "primary_criterion": "macro_f1",
+    "secondary_criteria": [
+        "validation_accuracy",
+        "validation_loss",
+        "parameter_count",
+        "generalization_gap",
+        "training_cost"
+    ],
+    "selected_model": "CNN improved aug+BN",
+    "selected_checkpoint": "c:\\Users\\Msi\\Desktop\\sessione invernale\\machine-learing\\progetto_cifar10-new\\models\\cnn_improved_aug_bn_best.keras",
+    "selected_validation_macro_f1": 0.8178082767659619,
+    "selected_validation_accuracy": 0.8204,
+    "selected_validation_loss": 0.520834743976593,
+    "difference_from_second_macro_f1": 0.017036144985193125,
+    "difference_from_second_accuracy": 0.019600000000000062,
+    "selection_strength": "vantaggio chiaro sulla validation",
+    "models_compared": [
+        "MLP baseline",
+        "CNN baseline",
+        "CNN improved aug+BN"
+    ],
+    "test_set_used": false,
+    "selection_locked": true
+}

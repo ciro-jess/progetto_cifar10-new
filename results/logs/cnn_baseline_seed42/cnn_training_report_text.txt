@@ -8,25 +8,25 @@ L'esperimento prevedeva un massimo di 50 epoche,
 mini-batch da 64 immagini e l'ottimizzatore Adam con
 learning rate iniziale pari a 0.001.
 
-Il training è terminato dopo 11 epoche. La
+Il training è terminato dopo 35 epoche. La
 migliore validation loss è stata osservata all'epoca
-3.
+27.
 
 Alla migliore epoca, la training accuracy è risultata pari al
-81.66%, mentre la validation accuracy è
-risultata pari al 79.54%.
+83.55%, mentre la validation accuracy è
+risultata pari al 80.08%.
 
 La training loss è risultata pari a
-0.517259, mentre la validation loss è risultata
-pari a 0.596151.
+0.463282, mentre la validation loss è risultata
+pari a 0.585083.
 
 Il generalization gap dell'accuracy è risultato pari al
-2.12%. La valutazione descrittiva è:
-gap contenuto.
+3.47%. La valutazione descrittiva è:
+gap moderato.
 
 La durata complessiva del training è stata pari a
-3.82 minuti, con un tempo medio di
-20.84 secondi per epoca.
+11.28 minuti, con un tempo medio di
+19.33 secondi per epoca.
 
 La CNN contiene 591,274 parametri addestrabili.
 

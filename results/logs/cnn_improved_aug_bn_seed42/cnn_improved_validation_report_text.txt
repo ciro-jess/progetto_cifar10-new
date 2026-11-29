@@ -1,0 +1,36 @@
+
+## Valutazione della CNN migliorata sul validation set
+
+Il miglior checkpoint della CNN migliorata è stato valutato sul
+validation set composto da 5.000 immagini, con 500 esempi per classe.
+
+Il modello ha ottenuto un'accuracy pari al
+82.04%, una macro precision pari a
+0.8259, una macro recall pari a
+0.8204 e un macro F1-score pari a
+0.8178.
+
+Il weighted F1-score è risultato pari a
+0.8178.
+
+La classe con il migliore F1-score è risultata
+ship (nave), con un
+valore pari a 0.9284.
+
+La classe più difficile è risultata
+cat (gatto), con un
+F1-score pari a 0.6667.
+
+La confusione più frequente riguarda immagini reali della classe
+cat classificate come
+frog, per un totale di
+84 esempi.
+
+La confidenza media delle predizioni corrette è risultata pari al
+88.98%, mentre quella delle
+predizioni errate è risultata pari al
+61.61%.
+
+La CNN migliorata utilizza data augmentation e Batch Normalization.
+Il modello è stato congelato dopo questa valutazione. Il test set non
+è stato utilizzato.

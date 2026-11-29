@@ -1,0 +1,40 @@
+
+## Confronto e selezione del modello
+
+Sono stati confrontati tre modelli sul validation set composto da
+5.000 immagini:
+
+1. MLP baseline;
+2. CNN baseline;
+3. CNN migliorata con data augmentation e Batch Normalization.
+
+Il criterio principale di selezione è stato il macro F1-score. Sono
+stati considerati anche validation accuracy, validation loss, numero
+dei parametri, generalization gap e costo computazionale.
+
+Il modello classificato al primo posto è risultato
+CNN improved aug+BN, con macro F1-score pari a
+0.8178, validation accuracy pari al
+82.04% e validation loss pari a
+0.520835.
+
+Il secondo modello classificato è risultato CNN baseline. La
+differenza di macro F1 tra il primo e il secondo modello è pari a
++0.0170, mentre la differenza di
+accuracy è pari a +1.96%.
+
+La valutazione della distanza tra i primi due modelli è:
+vantaggio chiaro sulla validation.
+
+Il confronto appaiato tra CNN baseline e CNN migliorata ha mostrato
+429 immagini classificate correttamente soltanto
+dalla CNN migliorata e 331 immagini classificate
+correttamente soltanto dalla CNN baseline. Il guadagno netto è quindi
+pari a 98 immagini.
+
+La selezione è stata registrata e bloccata prima dell'utilizzo del test
+set. Il checkpoint selezionato è:
+
+c:\Users\Msi\Desktop\sessione invernale\machine-learing\progetto_cifar10-new\models\cnn_improved_aug_bn_best.keras
+
+Il test set non è stato utilizzato durante il confronto o la selezione.

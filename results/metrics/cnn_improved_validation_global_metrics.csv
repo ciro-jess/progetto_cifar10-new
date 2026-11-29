@@ -1,0 +1,16 @@
+metric,value
+loss,0.520834743976593
+accuracy,0.8204
+macro_precision,0.8258971761930676
+macro_recall,0.8203999999999999
+macro_f1,0.8178082767659619
+weighted_precision,0.8258971761930676
+weighted_recall,0.8204
+weighted_f1,0.8178082767659619
+mean_confidence,0.8406685590744019
+mean_correct_confidence,0.8898397088050842
+mean_incorrect_confidence,0.6160584092140198
+mean_confidence_margin,0.7428456544876099
+mean_normalized_entropy,0.19265875548775688
+number_correct,4102.0
+number_incorrect,898.0

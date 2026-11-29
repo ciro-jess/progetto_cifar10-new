@@ -9,26 +9,26 @@ prevedeva un massimo di 50 epoche, mini-batch da
 64 immagini e Adam con learning rate iniziale pari a
 0.001.
 
-Il training è terminato dopo 38 epoche. La
+Il training è terminato dopo 50 epoche. La
 migliore validation loss è stata osservata all'epoca
-30.
+49.
 
 Alla migliore epoca, la training accuracy è risultata pari al
-76.72%, mentre la validation
+78.78%, mentre la validation
 accuracy è risultata pari al
-80.08%.
+82.04%.
 
 La training loss è risultata pari a
-0.677914, mentre la validation loss è
-risultata pari a 0.562763.
+0.616924, mentre la validation loss è
+risultata pari a 0.520835.
 
 Il generalization gap dell'accuracy è risultato pari al
--3.36%. La valutazione descrittiva
+-3.26%. La valutazione descrittiva
 è: gap moderato.
 
 La durata complessiva è stata pari a
-23.43 minuti, con un tempo medio
-di 36.99 secondi per epoca.
+29.34 minuti, con un tempo medio
+di 35.21 secondi per epoca.
 
 Il modello contiene 592,234 parametri.
 

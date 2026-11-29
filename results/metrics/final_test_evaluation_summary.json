@@ -1,0 +1,42 @@
+{
+    "evaluation_timestamp": "2026-11-29T13:00:39.198045",
+    "dataset": "CIFAR-10",
+    "test_examples": 10000,
+    "models_evaluated": [
+        "MLP baseline",
+        "CNN baseline",
+        "CNN improved aug+BN"
+    ],
+    "selected_model_before_test": "CNN improved aug+BN",
+    "selected_checkpoint": "c:\\Users\\Msi\\Desktop\\sessione invernale\\machine-learing\\progetto_cifar10-new\\models\\cnn_improved_aug_bn_best.keras",
+    "selected_model_validation": {
+        "loss": 0.520834743976593,
+        "accuracy": 0.8204,
+        "macro_f1": 0.8178082767659619
+    },
+    "selected_model_test": {
+        "loss": 0.5662773251533508,
+        "accuracy": 0.8072,
+        "macro_f1": 0.8041859674999158,
+        "correct_predictions": 8072,
+        "incorrect_predictions": 1928
+    },
+    "validation_test_difference": {
+        "loss": 0.04544258117675781,
+        "accuracy": -0.01319999999999999,
+        "macro_f1": -0.013622309266046129
+    },
+    "validation_test_assessment": "differenza contenuta tra validation e test",
+    "best_test_class": {
+        "class_name": "automobile",
+        "class_name_it": "automobile",
+        "f1_score": 0.9122636936500242
+    },
+    "worst_test_class": {
+        "class_name": "cat",
+        "class_name_it": "gatto",
+        "f1_score": 0.6465222348916762
+    },
+    "development_closed": true,
+    "models_modified_after_test": false
+}

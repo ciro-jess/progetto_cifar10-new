@@ -1,0 +1,35 @@
+{
+    "dataset": "CIFAR-10",
+    "problem_type": "Classificazione multiclasse",
+    "number_of_classes": 10,
+    "training_examples": 45000,
+    "validation_examples": 5000,
+    "test_examples": 10000,
+    "models": [
+        "MLP baseline",
+        "CNN baseline",
+        "CNN improved aug+BN"
+    ],
+    "selected_model": "CNN improved aug+BN",
+    "selected_model_test_loss": 0.5662773251533508,
+    "selected_model_test_accuracy": 0.8072,
+    "selected_model_macro_precision": 0.8135729046412108,
+    "selected_model_macro_recall": 0.8071999999999999,
+    "selected_model_macro_f1": 0.8041859674999158,
+    "selected_model_correct_predictions": 8072,
+    "selected_model_incorrect_predictions": 1928,
+    "best_class": {
+        "class_name": "automobile",
+        "class_name_it": "automobile",
+        "f1_score": 0.9122636936500242
+    },
+    "worst_class": {
+        "class_name": "cat",
+        "class_name_it": "gatto",
+        "f1_score": 0.6465222348916762
+    },
+    "validation_test_accuracy_difference": -0.01319999999999999,
+    "validation_test_f1_difference": -0.013622309266046129,
+    "models_modified_after_test": false,
+    "experimental_phase_completed": true
+}

@@ -1,0 +1,5 @@
+outcome,count
+Entrambe corrette,3673
+Entrambe errate,567
+Solo CNN baseline corretta,331
+Solo CNN migliorata corretta,429

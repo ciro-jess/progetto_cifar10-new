@@ -1,0 +1,41 @@
+{
+    "phase": "Fase 5 - Blocco E",
+    "comparison_split": "validation",
+    "validation_examples": 5000,
+    "models_compared": [
+        "MLP baseline",
+        "CNN baseline",
+        "CNN improved aug+BN"
+    ],
+    "ranking": [
+        {
+            "rank": 1,
+            "model": "CNN improved aug+BN",
+            "macro_f1": 0.8178082767659619,
+            "validation_accuracy": 0.8204,
+            "validation_loss": 0.520834743976593,
+            "parameters": 592234
+        },
+        {
+            "rank": 2,
+            "model": "CNN baseline",
+            "macro_f1": 0.8007721317807688,
+            "validation_accuracy": 0.8008,
+            "validation_loss": 0.5850828289985657,
+            "parameters": 591274
+        },
+        {
+            "rank": 3,
+            "model": "MLP baseline",
+            "macro_f1": 0.4374349676268241,
+            "validation_accuracy": 0.4464,
+            "validation_loss": 1.6110777854919434,
+            "parameters": 1707274
+        }
+    ],
+    "selected_model": "CNN improved aug+BN",
+    "selected_checkpoint": "c:\\Users\\Msi\\Desktop\\sessione invernale\\machine-learing\\progetto_cifar10-new\\models\\cnn_improved_aug_bn_best.keras",
+    "selection_criterion": "macro_f1",
+    "selection_locked": true,
+    "test_set_used": false
+}

@@ -1,0 +1,36 @@
+{
+    "experiment_name": "cnn_improved_aug_bn",
+    "evaluation_split": "validation",
+    "number_of_examples": 5000,
+    "number_of_classes": 10,
+    "loss": 0.520834743976593,
+    "accuracy": 0.8204,
+    "macro_precision": 0.8258971761930676,
+    "macro_recall": 0.8203999999999999,
+    "macro_f1": 0.8178082767659619,
+    "weighted_f1": 0.8178082767659619,
+    "number_correct": 4102,
+    "number_incorrect": 898,
+    "mean_confidence": 0.8406685590744019,
+    "mean_correct_confidence": 0.8898397088050842,
+    "mean_incorrect_confidence": 0.6160584092140198,
+    "best_class_by_f1": {
+        "class_name": "ship",
+        "class_name_it": "nave",
+        "f1_score": 0.9283551967709385
+    },
+    "worst_class_by_f1": {
+        "class_name": "cat",
+        "class_name_it": "gatto",
+        "f1_score": 0.6666666666666666
+    },
+    "most_frequent_confusion": {
+        "true_class": "cat",
+        "predicted_class": "frog",
+        "error_count": 84
+    },
+    "data_augmentation": true,
+    "batch_normalization": true,
+    "test_set_used": false,
+    "model_frozen_after_validation": true
+}

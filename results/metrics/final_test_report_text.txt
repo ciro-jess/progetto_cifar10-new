@@ -1,0 +1,42 @@
+
+## Valutazione finale sul test set
+
+I tre modelli congelati sono stati valutati sul test set ufficiale di
+CIFAR-10, composto da 10.000 immagini e bilanciato con 1.000 esempi per
+classe.
+
+Il modello principale era stato selezionato sul validation set prima
+dell'apertura del test. Il modello selezionato è risultato:
+
+CNN improved aug+BN
+
+Sul test set, il modello selezionato ha ottenuto una loss pari a
+0.566277, un'accuracy pari al
+80.72% e un macro F1-score pari a
+0.8042.
+
+Il modello ha classificato correttamente
+8072 immagini e ha
+commesso 1928 errori.
+
+La classe con il migliore F1-score sul test è risultata
+automobile
+(automobile), con un valore pari a
+0.9123.
+
+La classe più difficile è risultata
+cat
+(gatto), con un F1-score pari a
+0.6465.
+
+La differenza tra test accuracy e validation accuracy è risultata pari
+a -1.32%. La differenza tra macro
+F1 sul test e macro F1 sulla validation è risultata pari a
+-0.0136.
+
+Nel complesso, la valutazione indica:
+differenza contenuta tra validation e test.
+
+Dopo l'osservazione dei risultati sul test, lo sviluppo dei modelli è
+stato formalmente chiuso. Nessun modello è stato modificato o
+riaddestrato.

@@ -65,8 +65,8 @@
     "compiled": true,
     "training_started": true,
     "training_completed": true,
-    "epochs_completed": 38,
-    "best_epoch": 30,
-    "best_validation_loss": 0.5627626180648804,
-    "validation_accuracy_at_best_epoch": 0.8008000254631042
+    "epochs_completed": 50,
+    "best_epoch": 49,
+    "best_validation_loss": 0.520834743976593,
+    "validation_accuracy_at_best_epoch": 0.8203999996185303
 }
