@@ -7,6 +7,6 @@ Training accuracy alla migliore epoca,0.7878000140190125
 Validation accuracy alla migliore epoca,0.8203999996185303
 Validation accuracy massima,0.8203999996185303
 Generalization gap accuracy,-0.03259998559951782
-"Tempo totale, secondi",1760.5176278
-"Tempo medio per epoca, secondi",35.20823574600003
+"Tempo totale, secondi",1539.9410822999198
+"Tempo medio per epoca, secondi",30.796999052006285
 Numero parametri,592234.0

@@ -1,5 +1,5 @@
 {
-    "selection_timestamp": "2026-11-29T12:27:16.737358",
+    "selection_timestamp": "2026-12-26T20:28:22.115423",
     "selection_split": "validation",
     "primary_criterion": "macro_f1",
     "secondary_criteria": [

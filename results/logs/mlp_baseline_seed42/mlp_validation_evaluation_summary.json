@@ -3,31 +3,31 @@
     "evaluation_split": "validation",
     "number_of_examples": 5000,
     "number_of_classes": 10,
-    "loss": 1.6110777854919434,
-    "accuracy": 0.4464,
-    "macro_precision": 0.4574457062927757,
-    "macro_recall": 0.44639999999999996,
-    "macro_f1": 0.4374349676268241,
-    "weighted_f1": 0.43743496762682416,
-    "number_correct": 2232,
-    "number_incorrect": 2768,
-    "mean_confidence": 0.324799507856369,
-    "mean_correct_confidence": 0.3764549195766449,
-    "mean_incorrect_confidence": 0.2831467092037201,
+    "loss": 1.3077764511108398,
+    "accuracy": 0.5288,
+    "macro_precision": 0.52508747759256,
+    "macro_recall": 0.5287999999999999,
+    "macro_f1": 0.5236603118935882,
+    "weighted_f1": 0.5236603118935882,
+    "number_correct": 2644,
+    "number_incorrect": 2356,
+    "mean_confidence": 0.532420814037323,
+    "mean_correct_confidence": 0.618537187576294,
+    "mean_incorrect_confidence": 0.4357774555683136,
     "best_class_by_f1": {
         "class_name": "ship",
         "class_name_it": "nave",
-        "f1_score": 0.6192703461178671
+        "f1_score": 0.6526122823098075
     },
     "worst_class_by_f1": {
-        "class_name": "bird",
-        "class_name_it": "uccello",
-        "f1_score": 0.2002820874471086
+        "class_name": "cat",
+        "class_name_it": "gatto",
+        "f1_score": 0.359026369168357
     },
     "most_frequent_confusion": {
-        "true_class": "bird",
-        "predicted_class": "deer",
-        "error_count": 141
+        "true_class": "dog",
+        "predicted_class": "cat",
+        "error_count": 114
     },
     "test_set_used": false,
     "model_frozen_after_validation": true

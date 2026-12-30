@@ -27,8 +27,8 @@ Il generalization gap dell'accuracy è risultato pari al
 è: gap moderato.
 
 La durata complessiva è stata pari a
-29.34 minuti, con un tempo medio
-di 35.21 secondi per epoca.
+25.67 minuti, con un tempo medio
+di 30.80 secondi per epoca.
 
 Il modello contiene 592,234 parametri.
 

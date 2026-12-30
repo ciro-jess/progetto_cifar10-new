@@ -25,8 +25,8 @@ Il generalization gap dell'accuracy è risultato pari al
 gap moderato.
 
 La durata complessiva del training è stata pari a
-11.28 minuti, con un tempo medio di
-19.33 secondi per epoca.
+9.70 minuti, con un tempo medio di
+16.63 secondi per epoca.
 
 La CNN contiene 591,274 parametri addestrabili.
 

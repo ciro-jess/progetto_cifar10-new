@@ -27,9 +27,9 @@
         {
             "rank": 3,
             "model": "MLP baseline",
-            "macro_f1": 0.4374349676268241,
-            "validation_accuracy": 0.4464,
-            "validation_loss": 1.6110777854919434,
+            "macro_f1": 0.5236603118935882,
+            "validation_accuracy": 0.5288,
+            "validation_loss": 1.3077764511108398,
             "parameters": 1707274
         }
     ],
